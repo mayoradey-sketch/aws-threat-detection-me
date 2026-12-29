@@ -1,0 +1,19 @@
+11:38:59 done cores=1 rate=500 rep=1
+11:43:10 done cores=1 rate=2000 rep=1
+11:47:20 done cores=1 rate=5000 rep=1
+11:51:32 done cores=2 rate=500 rep=1
+11:55:50 done cores=2 rate=2000 rep=1
+12:00:00 done cores=2 rate=5000 rep=1
+12:04:08 done cores=1 rate=500 rep=2
+12:08:20 done cores=1 rate=2000 rep=2
+12:12:28 done cores=1 rate=5000 rep=2
+12:16:37 done cores=2 rate=500 rep=2
+12:20:50 done cores=2 rate=2000 rep=2
+12:25:02 done cores=2 rate=5000 rep=2
+12:29:16 done cores=1 rate=500 rep=3
+12:33:23 done cores=1 rate=2000 rep=3
+12:37:37 done cores=1 rate=5000 rep=3
+12:41:49 done cores=2 rate=500 rep=3
+12:46:03 done cores=2 rate=2000 rep=3
+12:50:20 done cores=2 rate=5000 rep=3
+ALLDONE
