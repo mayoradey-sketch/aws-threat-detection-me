@@ -1,0 +1,5 @@
+,flaws,splunk,total
+raw records,1939207,29896,1969103
+"missing/invalid time, name or source removed",1939207,29896,1969103
+duplicate events removed (same eventID),1225784,20716,1246500
+AWS service-linked events removed from attack data,1225784,19566,1245350

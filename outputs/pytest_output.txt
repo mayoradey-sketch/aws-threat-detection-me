@@ -1,0 +1,19 @@
+$ python -m pytest tests/ -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: .
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 7 items
+tests/test_pipeline_units.py::test_identity_key_fallbacks PASSED         [ 14%]
+tests/test_pipeline_units.py::test_event_indicators PASSED               [ 28%]
+tests/test_pipeline_units.py::test_window_features_values PASSED         [ 42%]
+tests/test_pipeline_units.py::test_spark_indicators_match_pandas PASSED  [ 57%]
+tests/test_pipeline_units.py::test_sigma_translation_positive_and_negative PASSED [ 71%]
+tests/test_pipeline_units.py::test_sigma_condition_with_not_filter PASSED [ 85%]
+tests/test_pipeline_units.py::test_all_rules_compile PASSED              [100%]
+=============================== warnings summary ===============================
+tests/test_pipeline_units.py: 11 warnings
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/types.py:861: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+    return pser.astype(pandas_type, copy=False)
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 7 passed, 11 warnings in 13.17s ========================

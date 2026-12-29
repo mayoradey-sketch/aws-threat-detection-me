@@ -1,0 +1,5 @@
+test set,comparison,model right / Sigma wrong,model wrong / Sigma right,test,statistic,p,reject H0 (p<0.05)
+seen,RandomForest vs Sigma (all rules),3175,2221,chi-square (cc),168.31152705707933,1.7296425367972484e-38,True
+seen,RandomForest vs Sigma (medium/high),262,3859,chi-square (cc),3137.883038097549,0.0,True
+unseen,RandomForest vs Sigma (all rules),3130,2356,chi-square (cc),108.91888443310245,1.6906493160659385e-25,True
+unseen,RandomForest vs Sigma (medium/high),247,3843,chi-square (cc),3159.908312958435,0.0,True

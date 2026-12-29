@@ -1,0 +1,24 @@
+,flaws,splunk,level
+AWS STS AssumeRole Misuse,41097,13403,low
+AWS IAM Backdoor Users Keys,43,51,medium
+AWS Successful Console Login Without MFA,6,38,medium
+AWS Suspicious SAML Activity,0,28,medium
+Ingress/Egress Security Group Modification,14,18,medium
+AWS Root Credentials,10841,13,medium
+AWS ConsoleLogin Failed Authentication,0,8,medium
+AWS Snapshot Backup Exfiltration,47,8,medium
+AWS CloudTrail Important Change,3,5,medium
+New Network ACL Entry Added,0,4,low
+Potential Bucket Enumeration on AWS,10207,3,low
+New Network Route Added,0,3,medium
+AWS RDS Master Password Change,0,2,medium
+AWS Bedrock Guardrail Deleted,0,1,medium
+AWS Bucket Deleted,4,1,medium
+AWS EC2 Startup Shell Script Change,0,1,high
+AWS User Login Profile Was Modified,3,1,high
+Malicious Usage Of IMDS Credentials Outside Of AWS Infrastructure,2485,0,high
+AWS Config Disabling Channel/Recorder,1,0,high
+AWS EC2 VM Export Failure,4,0,low
+AWS Key Pair Import Activity,14,0,medium
+AWS S3 Data Management Tampering,190,0,low
+AWS STS GetSessionToken Misuse,179,0,low

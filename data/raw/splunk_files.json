@@ -1,0 +1,622 @@
+[
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/suspicious_behaviour/abnormally_high_cloud_instances_launched/cloudtrail_behavioural_detections.json",
+  "technique": "abnormally_high_cloud_instances_launched",
+  "yml": "datasets/suspicious_behaviour/abnormally_high_cloud_instances_launched/abnormally_high_cloud_instances_launched_old.yml",
+  "id": "cc9b2674-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-10-28",
+  "file": "000_cloudtrail_behavioural_detections.json",
+  "http": "200",
+  "bytes": 16168404
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1525/container_implant/container_implant_1.json",
+  "technique": "T1525",
+  "yml": "datasets/attack_techniques/T1525/container_implant/container_implant_old.yml",
+  "id": "cc9b25f5-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-18",
+  "file": "001_container_implant_1.json",
+  "http": "200",
+  "bytes": 1015
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1525/container_implant/container_implant_2.json",
+  "technique": "T1525",
+  "yml": "datasets/attack_techniques/T1525/container_implant/container_implant_old.yml",
+  "id": "cc9b25f5-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-18",
+  "file": "002_container_implant_2.json",
+  "http": "200",
+  "bytes": 1015
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_setdefaultpolicyversion/aws_cloudtrail_events.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_setdefaultpolicyversion/aws_setdefaultpolicyversion.yml",
+  "id": "cc9b2643-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-02-22",
+  "file": "003_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 3824
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/assume_role_with_saml/assume_role_with_saml.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/assume_role_with_saml/assume_role_with_saml_old.yml",
+  "id": "cc9b263f-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-02-01",
+  "file": "004_assume_role_with_saml.json",
+  "http": "200",
+  "bytes": 83209
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_saml_update_identity_provider/aws_saml_update_identity_provider.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_saml_update_identity_provider/aws_saml_update_identity_provider.yml",
+  "id": "cc9b2640-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-26",
+  "file": "005_aws_saml_update_identity_provider.json",
+  "http": "200",
+  "bytes": 4237
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_createaccesskey/aws_cloudtrail_events.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_createaccesskey/aws_createaccesskey.yml",
+  "id": "cc9b263b-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-02-22",
+  "file": "006_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 89943
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_createloginprofile/aws_cloudtrail_events.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_createloginprofile/aws_createloginprofile.yml",
+  "id": "96c87adb-e09f-404c-8586-3132a9c2f949",
+  "date": "2021-02-22",
+  "file": "007_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 42875
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_saml_access_by_provider_user_and_principal/aws_saml_access_by_provider_user_and_principal.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_saml_access_by_provider_user_and_principal/aws_saml_access_by_provider_user_and_principal.yml",
+  "id": "cc9b263a-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-26",
+  "file": "008_aws_saml_access_by_provider_user_and_principal.json",
+  "http": "200",
+  "bytes": 17715
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_create_policy_version/aws_cloudtrail_events.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_create_policy_version/aws_create_policy_version.yml",
+  "id": "cc9b2645-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-02-22",
+  "file": "009_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 3817
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/attach_user_to_role/attach_user_to_role.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/attach_user_to_role/attach_user_to_role_old.yml",
+  "id": "cc9b263e-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-19",
+  "file": "010_attach_user_to_role.json",
+  "http": "200",
+  "bytes": 1466
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/aws_updateloginprofile/aws_cloudtrail_events.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/aws_updateloginprofile/aws_updateloginprofile.yml",
+  "id": "cc9b2639-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-02-22",
+  "file": "011_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 1687
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/create_IAM_role/create_IAM_role.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/create_IAM_role/create_IAM_role_old.yml",
+  "id": "cc9b263c-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-19",
+  "file": "012_create_IAM_role.json",
+  "http": "200",
+  "bytes": 2617
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/attach_role_trust_policy/attach_role_trust_policy.yml",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/attach_role_trust_policy/attach_role_trust_policy_old.yml",
+  "id": "cc9b2642-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-19",
+  "file": "013_attach_role_trust_policy.yml",
+  "http": "404",
+  "bytes": 0
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/sts_assumerole_usage/sts_assumerole_usage.json",
+  "technique": "T1078",
+  "yml": "datasets/attack_techniques/T1078/sts_assumerole_usage/sts_assumerole_usage_old.yml",
+  "id": "cc9b2636-efc9-11eb-926b-550bf0943fbb",
+  "date": "2020-08-19",
+  "file": "014_sts_assumerole_usage.json",
+  "http": "200",
+  "bytes": 8389
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1119/aws_exfil_datasync/cloudtrail.json",
+  "technique": "T1119",
+  "yml": "datasets/attack_techniques/T1119/aws_exfil_datasync/aws_exfil_datasync_old.yml",
+  "id": "cc9b264f-efc9-11eb-926b-550bf0943fbb",
+  "date": "2023-04-10",
+  "file": "015_cloudtrail.json",
+  "http": "200",
+  "bytes": 8218
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1537/aws_ami_shared_public/aws_cloudtrail_events.json",
+  "technique": "T1537",
+  "yml": "datasets/attack_techniques/T1537/aws_ami_shared_public/aws_ami_shared_public.yml",
+  "id": "cc9b2602-efc9-11eb-926b-5511f09431bb",
+  "date": "2023-03-31",
+  "file": "016_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 2979
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1537/aws_snapshot_exfil/aws_cloudtrail_events.json",
+  "technique": "T1537",
+  "yml": "datasets/attack_techniques/T1537/aws_snapshot_exfil/aws_snapshot_exfil.yml",
+  "id": "cc9b2602-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-07-20",
+  "file": "017_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 11268
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1537/aws_exfil_risk_events/aws_risk.log",
+  "technique": "T1537",
+  "yml": "datasets/attack_techniques/T1537/aws_exfil_risk_events/aws_exfil_risk_events.yml",
+  "id": "cc9b2602-efc9-1111-926b-5511f09431bb",
+  "date": "2023-03-31",
+  "file": "018_aws_risk.log",
+  "http": "200",
+  "bytes": 69094
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1110.002/aws_rds_password_reset/aws_cloudtrail_events.json",
+  "technique": "T1110.002",
+  "yml": "datasets/attack_techniques/T1110.002/aws_rds_password_reset/aws_rds_password_reset.yml",
+  "id": "baa24d41-2a93-43c6-af77-ff9e97f75191",
+  "date": "2022-08-08",
+  "file": "019_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 8635
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1204/aws_updatelambdafunctioncode/aws_cloudtrail_events.json",
+  "technique": "T1204",
+  "yml": "datasets/attack_techniques/T1204/aws_updatelambdafunctioncode/aws_updatelambdafunctioncode.yml",
+  "id": "0f63eedd-c3e4-42af-af33-c0959919c114",
+  "date": "2022-02-28",
+  "file": "020_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 3720
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1555.006/aws_anomalous_secrets_manager_batch_retrieval/aws_anomalous_secrets_manager_batch_retrieval.json",
+  "technique": "T1555.006",
+  "yml": "datasets/attack_techniques/T1555.006/aws_anomalous_secrets_manager_batch_retrieval/aws_anomalous_secrets_manager_batch_retrieval.yml",
+  "id": "58c8930b-66e5-4f65-826d-46a2136eeb76",
+  "date": "2026-09-29",
+  "file": "021_aws_anomalous_secrets_manager_batch_retrieval.json",
+  "http": "200",
+  "bytes": 19582
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1580/aws_iam_excessive_list_command_usage/aws_iam_excessive_list_command_usage.json",
+  "technique": "T1580",
+  "yml": "datasets/attack_techniques/T1580/aws_iam_old.yml",
+  "id": "cc9b264f-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-04-14",
+  "file": "022_aws_iam_excessive_list_command_usage.json",
+  "http": "200",
+  "bytes": 5038501
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1580/aws_iam_accessdenied_discovery_events/aws_iam_accessdenied_discovery_events.json",
+  "technique": "T1580",
+  "yml": "datasets/attack_techniques/T1580/aws_iam_old.yml",
+  "id": "cc9b264f-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-04-14",
+  "file": "023_aws_iam_accessdenied_discovery_events.json",
+  "http": "200",
+  "bytes": 1103597
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1580/aws_iam_assume_role_policy_brute_force/aws_iam_assume_role_policy_brute_force.json",
+  "technique": "T1580",
+  "yml": "datasets/attack_techniques/T1580/aws_iam_assume_role_policy_brute_force/data.yml",
+  "id": "e1e9c986-8c3b-443b-86d7-f82ce29180f9",
+  "date": "2025-08-12",
+  "file": "024_aws_iam_assume_role_policy_brute_force.json",
+  "http": "200",
+  "bytes": 15615
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1580/aws_bedrock_list_foundation_model_failures/cloudtrail.json",
+  "technique": "T1580",
+  "yml": "datasets/attack_techniques/T1580/aws_bedrock_list_foundation_model_failures/aws_bedrock_list_foundation_model_failures_old.yml",
+  "id": "09f580b9-cbc0-4d90-8e26-7dd4584a5650",
+  "date": "2025-04-10",
+  "file": "025_cloudtrail.json",
+  "http": "200",
+  "bytes": 15851
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1621/aws_failed_mfa/cloudtrail.json",
+  "technique": "T1621",
+  "yml": "datasets/attack_techniques/T1621/aws_failed_mfa/aws_failed_mfa_old.yml",
+  "id": "1c9b1174-efc9-11eb-926b-550bf0943fbb",
+  "date": "2022-10-03",
+  "file": "026_cloudtrail.json",
+  "http": "200",
+  "bytes": 16397
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1586.003/aws_console_login_multiple_ips/cloudtrail.json",
+  "technique": "T1586.003",
+  "yml": "datasets/attack_techniques/T1586.003/aws_console_login_multiple_ips/aws_console_login_multiple_ips_old.yml",
+  "id": "cc922674-efc9-11eb-926b-550bf0943f11",
+  "date": "2022-01-28",
+  "file": "027_cloudtrail.json",
+  "http": "200",
+  "bytes": 8654
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1087.004/aws_invoke_model_access_denied/cloudtrail.json",
+  "technique": "T1087.004",
+  "yml": "datasets/attack_techniques/T1087.004/aws_invoke_model_access_denied/aws_invoke_model_access_denied_old.yml",
+  "id": "c467c7d4-5b8d-44c8-9259-8847e1e4df7a",
+  "date": "2024-03-07",
+  "file": "028_cloudtrail.json",
+  "http": "200",
+  "bytes": 1509
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1098/aws_iam_delete_policy/aws_iam_delete_policy.json",
+  "technique": "T1098",
+  "yml": "datasets/attack_techniques/T1098/aws_iam_delete_policy/data.yml",
+  "id": "a3a9b580-0784-4205-952b-53c71752832d",
+  "date": "2025-08-12",
+  "file": "029_aws_iam_delete_policy.json",
+  "http": "200",
+  "bytes": 107317
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1098/aws_iam_successful_group_deletion/aws_iam_successful_group_deletion.json",
+  "technique": "T1098",
+  "yml": "datasets/attack_techniques/T1098/aws_iam_successful_group_deletion/data.yml",
+  "id": "af15eeb9-cadd-4e69-8346-3e83f7d988c0",
+  "date": "2025-08-12",
+  "file": "030_aws_iam_successful_group_deletion.json",
+  "http": "200",
+  "bytes": 77518
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1098/aws_iam_failure_group_deletion/aws_iam_failure_group_deletion.json",
+  "technique": "T1098",
+  "yml": "datasets/attack_techniques/T1098/aws_iam_failure_group_deletion/data.yml",
+  "id": "f00793d6-bbb7-446e-b78c-35b86cb6f0cc",
+  "date": "2025-08-12",
+  "file": "031_aws_iam_failure_group_deletion.json",
+  "http": "200",
+  "bytes": 47083
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1201/aws_password_policy/cloudtrail.json",
+  "technique": "T1201",
+  "yml": "datasets/attack_techniques/T1201/aws_password_policy/aws_password_policy_old.yml",
+  "id": "cc9b2114-efc9-11eb-116b-550bf0943fbb",
+  "date": "2023-01-26",
+  "file": "032_cloudtrail.json",
+  "http": "200",
+  "bytes": 7001
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1201/aws_password_policy/amazon_security_lake.json",
+  "technique": "T1201",
+  "yml": "datasets/attack_techniques/T1201/aws_password_policy/aws_password_policy_old.yml",
+  "id": "cc9b2114-efc9-11eb-116b-550bf0943fbb",
+  "date": "2023-01-26",
+  "file": "033_amazon_security_lake.json",
+  "http": "200",
+  "bytes": 5349
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/put_bucketlifecycle/aws_cloudtrail_events.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/put_bucketlifecycle/put_bucketlifecycle.yml",
+  "id": "31c58bb8-66d9-4dfb-a614-3843d111e1c8",
+  "date": "2022-07-19",
+  "file": "034_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 10237
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/delete_cloudwatch_log_group/aws_cloudtrail_events.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/delete_cloudwatch_log_group/delete_cloudwatch_log_group.yml",
+  "id": "31c58bb8-66d9-4dfb-a614-3843d071e1c8",
+  "date": "2022-07-19",
+  "file": "035_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 3997
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/update_cloudtrail/aws_cloudtrail_events.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/update_cloudtrail/update_cloudtrail.yml",
+  "id": "e95c46cb-7bd8-4824-a1da-3a559058dced",
+  "date": "2022-07-19",
+  "file": "036_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 9780
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/aws_bedrock_delete_guardrails/cloudtrail.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/aws_bedrock_delete_guardrails/aws_bedrock_delete_guardrails_old.yml",
+  "id": "cdd4205f-e570-42ee-add9-048f2ac48a62",
+  "date": "2025-04-10",
+  "file": "037_cloudtrail.json",
+  "http": "200",
+  "bytes": 1546
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/aws_bedrock_delete_model_invocation_logging/cloudtrail.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/aws_bedrock_delete_model_invocation_logging/aws_bedrock_delete_model_invocation_logging_old.yml",
+  "id": "09f580b9-cbc0-4d90-8e26-7dd4584a5650",
+  "date": "2025-04-10",
+  "file": "038_cloudtrail.json",
+  "http": "200",
+  "bytes": 1410
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/aws_delete_security_services/aws_cloudtrail_events.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/aws_delete_security_services/aws_delete_security_services.yml",
+  "id": "31c58b11-66d9-4dfb-a614-3843d111e1c8",
+  "date": "2022-07-19",
+  "file": "039_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 8783
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/aws_cloudtrail_events.json",
+  "technique": "T1562.008",
+  "yml": "datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/stop_delete_cloudtrail.yml",
+  "id": "cc9b2603-efc9-11eb-926b-55ddf0dd3fbb",
+  "date": "2022-07-12",
+  "file": "040_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 2964
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078.004/aws_login_sfa/cloudtrail.json",
+  "technique": "T1078.004",
+  "yml": "datasets/attack_techniques/T1078.004/aws_login_sfa/aws_login_sfa_old.yml",
+  "id": "1c9b1174-efc9-11eb-111b-550bf3933fbb",
+  "date": "2022-10-03",
+  "file": "041_cloudtrail.json",
+  "http": "200",
+  "bytes": 2272
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1204.003/aws_ecr_container_upload/aws_ecr_container_upload.json",
+  "technique": "T1204.003",
+  "yml": "datasets/attack_techniques/T1204.003/aws_ecr_container_upload/aws_ecr_container_upload.yml",
+  "id": "0f63eedd-c3e4-42af-af33-c0959919c494",
+  "date": "2021-08-18",
+  "file": "042_aws_ecr_container_upload.json",
+  "http": "200",
+  "bytes": 11648
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1204.003/aws_ecr_image_scanning/aws_ecr_scanning_findings_events.json",
+  "technique": "T1204.003",
+  "yml": "datasets/attack_techniques/T1204.003/aws_ecr_image_scanning/aws_ecr_image_scanning.yml",
+  "id": "b6751b2a-ba1e-4a53-9585-381bc5f166f1",
+  "date": "2021-08-18",
+  "file": "043_aws_ecr_scanning_findings_events.json",
+  "http": "200",
+  "bytes": 69038
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1204.003/risk_dataset/aws_ecr_risk_dataset.log",
+  "technique": "T1204.003",
+  "yml": "datasets/attack_techniques/T1204.003/risk_dataset/risk_dataset.yml",
+  "id": "b6751b2a-ba1e-4d23-9585-384fc5f166f1",
+  "date": "2021-08-18",
+  "file": "044_aws_ecr_risk_dataset.log",
+  "http": "200",
+  "bytes": 520330
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1098.003/aws_iam_role_created_with_external_trust/aws_iam_role_created_with_external_trust.json",
+  "technique": "T1098.003",
+  "yml": "datasets/attack_techniques/T1098.003/aws_iam_role_created_with_external_trust/aws_iam_role_created_with_external_trust.yml",
+  "id": "4671474A-30E9-4E05-A33A-AEC49E0B5079",
+  "date": "2026-10-12",
+  "file": "045_aws_iam_role_created_with_external_trust.json",
+  "http": "200",
+  "bytes": 1325
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1110.003/aws_multiple_login_fail_per_user/cloudtrail.json",
+  "technique": "T1110.003",
+  "yml": "datasets/attack_techniques/T1110.003/aws_multiple_login_fail_per_user/aws_multiple_login_fail_per_user_old.yml",
+  "id": "cc222611-efc9-11eb-9211-110bf0943fbb",
+  "date": "2023-01-26",
+  "file": "046_cloudtrail.json",
+  "http": "200",
+  "bytes": 26265
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1110.003/aws_mulitple_failed_console_login/aws_cloudtrail.json",
+  "technique": "T1110.003",
+  "yml": "datasets/attack_techniques/T1110.003/aws_mulitple_failed_console_login/aws_mulitple_failed_console_login.yml",
+  "id": "cc9b2674-efc9-11eb-9211-110bf0943fbb",
+  "date": "2022-09-26",
+  "file": "047_aws_cloudtrail.json",
+  "http": "200",
+  "bytes": 35113
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1526/aws_security_scanner/aws_security_scanner.json",
+  "technique": "T1526",
+  "yml": "datasets/attack_techniques/T1526/aws_security_scanner/aws_security_scanner.yml",
+  "id": "cc9b2659-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-04-13",
+  "file": "048_aws_security_scanner.json",
+  "http": "200",
+  "bytes": 1033222
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1578.005/aws_ec2_startup_script_modification/aws_ec2_startup_script_modification.json",
+  "technique": "T1578.005",
+  "yml": "datasets/attack_techniques/T1578.005/aws_ec2_startup_script_modification/aws_ec2_startup_script_modification.yml",
+  "id": "85062c20-6b3e-438a-a17c-1d953c2dedb4",
+  "date": "2026-10-07",
+  "file": "049_aws_ec2_startup_script_modification.json",
+  "http": "200",
+  "bytes": 3367
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1485/aws_delete_knowledge_base/cloudtrail.json",
+  "technique": "T1485",
+  "yml": "datasets/attack_techniques/T1485/aws_delete_knowledge_base/aws_delete_knowledge_base_old.yml",
+  "id": "984e9022-b87b-499a-a260-8d0282c46ea2",
+  "date": "2025-04-10",
+  "file": "050_cloudtrail.json",
+  "http": "200",
+  "bytes": 1415
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1110.001/aws_login_failure/aws_cloudtrail_events.json",
+  "technique": "T1110.001",
+  "yml": "datasets/attack_techniques/T1110.001/aws_login_failure/aws_login_failure.yml",
+  "id": "efa49be2-3149-4802-b2b1-67c11403cb29",
+  "date": "2022-08-08",
+  "file": "051_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 8107
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction.raw",
+  "technique": "T1552.004",
+  "yml": "datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_old.yml",
+  "id": "cc9b25e0-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-26",
+  "file": "052_certutil_exe_certificate_extraction.raw",
+  "http": "404",
+  "bytes": 0
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.007/aws_delete_acl/aws_cloudtrail_events.json",
+  "technique": "T1562.007",
+  "yml": "datasets/attack_techniques/T1562.007/aws_delete_acl/aws_delete_acl.yml",
+  "id": "cc9b2605-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-12",
+  "file": "053_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 16030714
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1562.007/aws_create_acl/aws_cloudtrail_events.json",
+  "technique": "T1562.007",
+  "yml": "datasets/attack_techniques/T1562.007/aws_create_acl/aws_create_acl.yml",
+  "id": "cc9b2603-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-12",
+  "file": "054_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 16030714
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1021.008/aws_ec2_multiple_ssh_public_keys_uploaded/aws_ec2_multiple_ssh_public_keys_uploaded.json",
+  "technique": "T1021.008",
+  "yml": "datasets/attack_techniques/T1021.008/aws_ec2_multiple_ssh_public_keys_uploaded/aws_ec2_multiple_ssh_public_keys_uploaded.yml",
+  "id": "ee72185e-b511-41e9-afb9-91ae723a07f5",
+  "date": "2026-09-29",
+  "file": "055_aws_ec2_multiple_ssh_public_keys_uploaded.json",
+  "http": "200",
+  "bytes": 19944
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1530/aws_exfil_high_no_getobject/cloudtrail.json",
+  "technique": "T1530",
+  "yml": "datasets/attack_techniques/T1530/aws_exfil_high_no_getobject/aws_exfil_high_no_getobject_old.yml",
+  "id": "cc9b25e3-efc9-1111-926b-550bf0943fbb",
+  "date": "2023-04-12",
+  "file": "056_cloudtrail.json",
+  "http": "200",
+  "bytes": 160393
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1530/aws_s3_public_bucket/aws_cloudtrail_events.json",
+  "technique": "T1530",
+  "yml": "datasets/attack_techniques/T1530/aws_s3_public_bucket/aws_s3_public_bucket.yml",
+  "id": "cc9b25e3-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-12",
+  "file": "057_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 14518
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1530/aws_cloudwatch_logs_high_volume_retrieval/aws_cloudwatch_logs_high_volume_retrieval.json",
+  "technique": "T1530",
+  "yml": "datasets/attack_techniques/T1530/aws_cloudwatch_logs_high_volume_retrieval/aws_cloudwatch_logs_high_volume_retrieval.yml",
+  "id": "64a58b0f-ef34-44e6-bda0-f10457e9cbc0",
+  "date": "2026-09-21",
+  "file": "058_aws_cloudwatch_logs_high_volume_retrieval.json",
+  "http": "200",
+  "bytes": 1145400
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1486/s3_file_encryption/aws_cloudtrail_events.json",
+  "technique": "T1486",
+  "yml": "datasets/attack_techniques/T1486/s3_file_encryption/s3_file_encryption.yml",
+  "id": "cc9b2610-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-11",
+  "file": "059_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 3880
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1486/aws_kms_key/aws_cloudtrail_events.json",
+  "technique": "T1486",
+  "yml": "datasets/attack_techniques/T1486/aws_kms_key/aws_kms_key.yml",
+  "id": "cc9b2611-efc9-11eb-926b-550bf0943fbb",
+  "date": "2021-01-11",
+  "file": "060_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 984076
+ },
+ {
+  "url": "https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1552/aws_getpassworddata/aws_cloudtrail_events.json",
+  "technique": "T1552",
+  "yml": "datasets/attack_techniques/T1552/aws_getpassworddata/aws_getpassworddata.yml",
+  "id": "5a01d722-30cb-4138-9311-e53f76912938",
+  "date": "2025-08-12",
+  "file": "061_aws_cloudtrail_events.json",
+  "http": "200",
+  "bytes": 130776
+ }
+]
